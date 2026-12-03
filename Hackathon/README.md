@@ -45,8 +45,10 @@ The repository has six folders with the same internal structure and files. Each 
 ├── :open_file_folder:04_Reproducible  
 ├── :open_file_folder:05_Organization_Structure  
 ├── :open_file_folder:06_Other_considerations   
+├── :open_file_folder:99_suporting_material_for_hackathon  
 ├── :page_facing_up:LICENSE  
 └── :page_facing_up:README.md  
+
 
 In each folder, we provide the same initial files to be reviewed and modified in the Hackathon. 
 

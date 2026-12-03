@@ -21,7 +21,7 @@ The Top10 Open, Reliable and Transparent (ORT) practices that we consider to be 
 | 9 | Other | Provide clear and complete documentation (i.e. README and metadata) |
 | 10 | Reproducible | Record and report required softwares, packages and their versions |
 
-In total, we identified 39 best practices for code sharing (see Rodrigures et al. 2026).
+In total, we identified 39 best practices for code sharing, see file `suppl_CodeStandard_39bestpractices_v2_0_1.pdf`.
 
 
 ## How to use this repository
@@ -49,7 +49,7 @@ In addition to the analysis script, the `CodeStandard` also implements best prac
 *The `CodeStandard` folder is intended to serve as a reference for good practices in code sharing. The place you return to whenever you need an example of how to implement an ORT practice in your own coding.*
 
 ### `Hackathon` folder
-We also share the [`Hackathon`](Hackathon/) repository that was used to create the Code Standard. In this folder, you can find [the original code and supporting documentation](Hackathon/00_base_code), as well as folders for each of the focus areas of code review (i.e. Reported, Run, Reliable, Reproducible, Organisation & Structure, and Other considerations) and other auxiliary documentation used during the hackathon. More supporting files can be found on [OSF](https://osf.io/762u4/).
+We also share the [`Hackathon`](Hackathon/) repository that was used to create the Code Standard. In this folder, you can find [the original code and supporting documentation](Hackathon/00_base_code), as well as folders for each of the focus areas of code review (i.e. Reported, Run, Reliable, Reproducible, Organisation & Structure, and Other considerations) and other auxiliary documentation used during the hackathon. More supporting files can be found on folder [99_suporting_material_for_hackathon](Hackathon/99_suporting_material_for_hackathon).
 
 We share the `Hackathon` repository to ensure transparency on how the Code Standard was created, and to allow for the intermediate files and Hackathon structure to be used for teaching purposes. For example, it can be used as a reference to organize your own hackathon to create code standards for other often-used analyses in Ecology and Evolution.
 
@@ -73,7 +73,7 @@ git sparse-checkout set Templates/
 If you use this repository, please cite:
 
 - **Paper:** Rodrigues et al. (2026). *A Code Standard for Ecology and Evolution*. Preprint. <https://doi.org/[DOI]>
-- **Code:** Rodrigues et al. (2026). *A Code Standard for Ecology and Evolution (version 1)* [Computer software]. Zenodo. <https://doi.org/[DOI]>
+- **Code:** Rodrigues et al. (2026). *A Code Standard for Ecology and Evolution (v1.0.0)* [Computer software]. Zenodo. <https://doi.org/[DOI]>
 
 
 ## References
