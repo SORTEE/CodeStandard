@@ -1,17 +1,17 @@
 # A Code Standard for Ecology and Evolution
 
-**Authors:** Arthur V. Rodrigues, Cecilia Baldoni, Mattia Ghilardi, Saoirse Kelleher, Abhishek Kumar, Martin Luquet, Charlotte Recapet, Kevin R. Bairos-Novak, Giulia Masoero, Matthieu Paquet, Alfredo Sánchez-Tójar, Saeed Shafiei Sabet, Gabe Winter & Natalie E. van Dis
+**Authors:** Arthur V. Rodrigues, Cecilia Baldoni, Mattia Ghilardi, Saoirse Kelleher, Abhishek Kumar, Martin Luquet, Charlotte Recapet, Kevin R. Bairos-Novak, Giulia Masoero, Matthieu Paquet, Alfredo Sánchez-Tójar, Saeed Shafiei Sabet & Natalie E. van Dis
 
-The [Code Standard](CodeStandard/) is a piece of R code with accompanying metadata files that can be used as an accessible and easy way to implement transparent and reproducible practices in your own coding by example. To enable easy implementation of Open, Reliable, and Transparent (ORT) best practices for code sharing, we also offer a [repository template](Templates/) that you can download to get started with preparing your code for sharing, including clear folder structure, a README file template, analysis script templates, and more.
+The [Code Standard](CodeStandard/) is a piece of R code with accompanying metadata files that can be used as an accessible and practical way to implement reproducible and reusable practices. To enable the implementation of best practices for code sharing, we also offer a [repository template](Templates/) that you can download to get started with preparing your code for sharing, including clear folder structure, a README file template, analysis script templates, and more.
 
-The Code Standard was created by members of the Society for Open, Reliable, and Transparent Ecology and Evolutionary Biology ([SORTEE](https://sortee.org/)), coming together as a community to discuss good code sharing practices in Ecology and Evolution as part of a [Hackathon](Hackathon/) to review and rewrite an existing piece of R code coming from a published paper (see details in Rodrigues et al. 2026).
+The Code Standard was created by members of the Society for Open, Reliable, and Transparent Ecology and Evolutionary Biology ([SORTEE](https://sortee.org/)), coming together as a community to discuss good code sharing practices in Ecology and Evolution as part of a [Hackathon](Hackathon/) to review and rewrite open R code from a published paper (see details in Rodrigues et al. 2026).
 
-The Top10 Open, Reliable and Transparent (ORT) practices that we consider to be essential for code sharing in Ecology and Evolution and beyond are:
+The Top10 practices that we consider to be essential for code sharing in Ecology, Evolution, and beyond are:
 
-| Rank | Topic | ORT practice |
+| Rank | Topic | Code sharing practice |
 |------|-------|--------------|
 | 1 | Run | Ensure that your code runs without error and mistakes |
-| 2 | Reported | Ensure that shared code matches the methods description in the associated paper |
+| 2 | Reported | Ensure that shared code matches the methods description in the accompanying paper |
 | 3 | Reproducible | Ensure that all results, figures, and conclusions are reproducible from the code |
 | 4 | Reported, Reliable, Organisation & Structure | Extensively comment your scripts |
 | 5 | Run, Organisation & Structure | Use an appropriate folder structure for your project |
@@ -21,7 +21,7 @@ The Top10 Open, Reliable and Transparent (ORT) practices that we consider to be 
 | 9 | Other | Provide clear and complete documentation (i.e. README and metadata) |
 | 10 | Reproducible | Record and report required softwares, packages and their versions |
 
-In total, we identified 39 best practices for code sharing, see file `suppl_CodeStandard_39bestpractices_v2_0_1.pdf`.
+In total, we identified 39 best practices for code sharing (see file `suppl_CodeStandard_39bestpractices_v2_0_1.pdf`).
 
 
 ## How to use this repository
@@ -40,16 +40,16 @@ git clone https://github.com/SORTEE/CodeStandard.git
 ```
 
 ### `CodeStandard` folder
-In [`CodeStandard`](CodeStandard/) you will find the example code and support documentation implementing Open, Reliable and Transparent (ORT) best practices for code sharing.
+In [`CodeStandard`](CodeStandard/) you will find the example code and support documentation implementing the 39 best practices for code sharing that we identified.
 
-For this practical example, we chose a relatively simple and common ecology and evolution analysis that constructs a fitness curve from experimental data, coming from a published paper (van Dis et al. 2023). As such, [the Code Standard analysis script](CodeStandard/scripts/1a_CatFoodExp2021_analysis_fitness.R) offers all basic steps in an analysis workflow: loading required packages, exploring the data, data preparation, fitting a model, summarizing results and creating visualization outputs. 
+For this practical example, we chose a relatively common ecology and evolution analysis that constructs a fitness curve from experimental data, coming from a published paper (van Dis et al. 2023). As such, [the Code Standard analysis script](CodeStandard/scripts/1a_CatFoodExp2021_analysis_fitness.R) includes all the basic steps of an analysis workflow: loading required software packages, data exploration and preparation, fitting statistical models, and summarizing and visualizing the results. 
 
 In addition to the analysis script, the `CodeStandard` also implements best practices for code support documentation including recording software versions via [`{renv}`](CodeStandard/renv.lock), using an appropriate [folder structure](CodeStandard/), and clear and complete documentation (e.g. a clear [README file](CodeStandard/README.md)). 
 
-*The `CodeStandard` folder is intended to serve as a reference for good practices in code sharing. The place you return to whenever you need an example of how to implement an ORT practice in your own coding.*
+*The `CodeStandard` folder is intended to serve as a reference for good practices in code sharing. The place you return to whenever you need an example of how to implement code sharing practices in your own coding.*
 
 ### `Hackathon` folder
-We also share the [`Hackathon`](Hackathon/) repository that was used to create the Code Standard. In this folder, you can find [the original code and supporting documentation](Hackathon/00_base_code), as well as folders for each of the focus areas of code review (i.e. Reported, Run, Reliable, Reproducible, Organisation & Structure, and Other considerations) and other auxiliary documentation used during the hackathon. More supporting files can be found on folder [99_suporting_material_for_hackathon](Hackathon/99_suporting_material_for_hackathon).
+We also share the [`Hackathon`](Hackathon/) repository that was used to create the Code Standard. In this folder, you can find [the original code and supporting documentation](Hackathon/00_base_code), as well as folders for each of the focus areas of code review (i.e. Reported, Run, Reliable, Reproducible, Organisation & Structure, and Other considerations) and other [supporting documentation](Hackathon/Supporting_material_for_hackathon) used during the hackathon (incl. presentation slides and code review / ranking forms).
 
 We share the `Hackathon` repository to ensure transparency on how the Code Standard was created, and to allow for the intermediate files and Hackathon structure to be used for teaching purposes. For example, it can be used as a reference to organize your own hackathon to create code standards for other often-used analyses in Ecology and Evolution.
 
