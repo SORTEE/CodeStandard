@@ -2,6 +2,8 @@
 
 **Authors:** Arthur V. Rodrigues, Cecilia Baldoni, Mattia Ghilardi, Saoirse Kelleher, Abhishek Kumar, Martin Luquet, Charlotte Recapet, Kevin R. Bairos-Novak, Giulia Masoero, Matthieu Paquet, Alfredo Sánchez-Tójar, Saeed Shafiei Sabet & Natalie E. van Dis
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24928689.svg)](https://doi.org/10.5281/zenodo.24928689)
+
 The [Code Standard](CodeStandard/) is a piece of R code with accompanying metadata files that can be used as an accessible and practical way to implement reproducible and reusable practices. To enable the implementation of best practices for code sharing, we also offer a [repository template](Templates/) that you can download to get started with preparing your code for sharing, including clear folder structure, a README file template, analysis script templates, and more.
 
 The Code Standard was created by members of the Society for Open, Reliable, and Transparent Ecology and Evolutionary Biology ([SORTEE](https://sortee.org/)), coming together as a community to discuss good code sharing practices in Ecology and Evolution as part of a [Hackathon](Hackathon/) to review and rewrite open R code from a published paper (see details in Rodrigues et al. 2026).
@@ -73,7 +75,7 @@ git sparse-checkout set Templates/
 If you use this repository, please cite:
 
 - **Paper:** Rodrigues et al. (2026). *A Code Standard for Ecology and Evolution*. Preprint. <https://doi.org/[DOI]>
-- **Code:** Rodrigues et al. (2026). *A Code Standard for Ecology and Evolution (v1.0.0)* [Computer software]. Zenodo. <https://doi.org/[DOI]>
+- **Code:** Rodrigues et al. (2026). *A Code Standard for Ecology and Evolution (v1.0.0)* [Computer software]. Zenodo. <https://doi.org/10.5281/zenodo.24928689>
 
 
 ## References
